@@ -43,21 +43,21 @@ To switch exercises, duplicate the browser tab and replace all the code with the
 
 ## AI use
 
-<picture>
+<a href="https://0rwx.com/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/0rwx/AI-0-dark.svg">
   <img src="assets/0rwx/AI-0-light.svg" alt="AI:0" width="52" height="52">
-</picture>
-<picture>
+</picture></a>
+<a href="https://0rwx.com/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/0rwx/AI-R-dark.svg">
   <img src="assets/0rwx/AI-R-light.svg" alt="AI:r" width="52" height="52">
-</picture>
+</picture></a>
 
-- **AI:0 for the exercise.** Read the loop and tests yourself, write every line of your refactor, and run and interpret the tests. That reading, refactoring, and checking is what you’re practising.
-- **AI:r for help.** You can ask AI to explain a C++ concept or standard-library utility, or to help you understand an error or warning. Use the explanation to work out and verify your own change.
+- **[AI:0](https://0rwx.com/) for the exercise.** Read the loop and tests yourself, write every line of your refactor, and run and interpret the tests. That reading, refactoring, and checking is what you’re practising.
+- **[AI:r](https://0rwx.com/) for help.** You can ask AI to explain a C++ concept or standard-library utility, or to help you understand an error or warning. Use the explanation to work out and verify your own change.
 
 **Pro tip.** Compiler Explorer gives you a place to write the refactor without Visual Studio’s AI autocomplete.
 
-The symbols come from the [0rwx framework](https://0rwx.com). [Original artwork](https://github.com/NamtaoProductions/0rwx.com/tree/main/static)
+The symbols come from the [0rwx framework](https://0rwx.com/). [Original artwork](https://github.com/NamtaoProductions/0rwx.com/tree/main/static)
 
 ## Exercises
 
