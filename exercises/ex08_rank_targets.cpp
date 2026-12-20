@@ -1,4 +1,4 @@
-// Challenge 7: Rank and select lock-on targets
+// Challenge 8: Rank and select lock-on targets
 //
 // The lock-on menu ranks all targets by distance from the player. Auto-lock
 // selects just the closest target and returns its ID without reordering the

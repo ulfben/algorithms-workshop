@@ -1,4 +1,4 @@
-// Challenge 8: Group AI updates by proximity
+// Challenge 11: Group AI updates by proximity
 //
 // An AI update processes nearby enemies first. Move every enemy at or
 // inside the given radius to the front and return the size of that group.

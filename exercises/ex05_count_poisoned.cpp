@@ -1,4 +1,4 @@
-// Challenge 2: Count enemies with an active poison effect
+// Challenge 5: Count enemies with an active poison effect
 //
 // A debug HUD shows how many enemies in the supplied roster have a poison
 // effect. Count enemies with the flag set, regardless of their remaining HP.

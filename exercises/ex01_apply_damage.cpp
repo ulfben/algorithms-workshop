@@ -1,4 +1,4 @@
-// Challenge 5: Apply an area effect and keep HP in range
+// Challenge 1: Apply an area effect and keep HP in range
 //
 // Apply an area effect to each enemy. Positive damage reduces HP and negative
 // damage heals. Input HP is in [0, 100] and damage is in [-100, 100]. Keep

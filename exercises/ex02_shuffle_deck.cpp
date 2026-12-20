@@ -1,4 +1,4 @@
-// Challenge 11: Shuffle a deck at the start of a match
+// Challenge 2: Shuffle a deck at the start of a match
 //
 // The match owns its random engine so it can use a fixed seed for replay
 // and tests. Use that engine to shuffle this deck in place. Preserve every

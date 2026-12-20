@@ -1,4 +1,4 @@
-// Challenge 3: Ask three questions about a map row
+// Challenge 6: Ask three questions about a map row
 //
 // The level editor previews a walking route across a row. The route must
 // have at least one tile, and every tile must be floor. A separate warning

@@ -1,4 +1,4 @@
-// Challenge 4: Total the weight carried by a player
+// Challenge 9: Total the weight carried by a player
 //
 // The inventory UI displays the player's carried weight in kilograms. Add
 // the weight of every item, including repeated items. An empty inventory
