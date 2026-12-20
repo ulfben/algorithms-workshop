@@ -24,17 +24,18 @@ if(CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
 endif()
 
 set(workshop_exercises
-    ex01_find_first_dead
-    ex02_count_poisoned
-    ex03_row_walkable
-    ex04_total_weight
-    ex05_apply_damage
-    ex06_remove_inactive_bullets
-    ex07_rank_targets
-    ex08_partition_near
-    ex09_unique_contacts
+    ex01_apply_damage
+    ex02_shuffle_deck
+    ex03_enemy_selected
+    ex04_find_first_dead
+    ex05_count_poisoned
+    ex06_row_walkable
+    ex07_remove_inactive_bullets
+    ex08_rank_targets
+    ex09_total_weight
     ex10_filter_and_label_enemies
-    ex11_shuffle_deck
+    ex11_partition_near
+    ex12_unique_contacts
 )
 
 foreach(exercise IN LISTS workshop_exercises)

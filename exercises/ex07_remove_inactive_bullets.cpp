@@ -1,4 +1,4 @@
-// Challenge 6: Clean up bullets after the update
+// Challenge 7: Clean up bullets after the update
 //
 // The game removes spent bullets and bullets beyond the playfield. A bullet
 // on any boundary is still inside. Shrink the caller's vector and keep the

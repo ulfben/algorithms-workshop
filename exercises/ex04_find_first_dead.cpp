@@ -1,8 +1,7 @@
-// Challenge 1: Search a combat roster
+// Challenge 4: Find the first dead enemy
 //
-// The HUD keeps its selected enemy IDs in selection order. Check whether an
-// exact ID is selected. The respawn system scans the roster in spawn order.
-// Return a copy of the first enemy with zero or negative HP, or no value.
+// The respawn system scans the roster in spawn order. Return a copy of
+// the first enemy with zero or negative HP, or no value.
 
 #include <gtest/gtest.h>
 
@@ -16,18 +15,7 @@ struct Enemy {
     int hp;
 };
 
-// Both search algorithms share a reference page.
 // https://en.cppreference.com/cpp/algorithm/find
-bool is_enemy_selected(const std::vector<int>& selectedIds, int id) {
-    // TODO: Use std::find. What does it return when the ID is absent?
-    for (int selectedId : selectedIds) {
-        if (selectedId == id) {
-            return true;
-        }
-    }
-    return false;
-}
-
 // The result uses std::optional to represent a missing enemy.
 // https://en.cppreference.com/cpp/utility/optional
 std::optional<Enemy> find_first_dead(const std::vector<Enemy>& enemies) {
@@ -39,17 +27,6 @@ std::optional<Enemy> find_first_dead(const std::vector<Enemy>& enemies) {
         }
     }
     return std::nullopt;
-}
-
-TEST(SelectedEnemyTest, FindsAnExactIdInAnUnsortedSelection) {
-    const std::vector<int> selectedIds{7, 42, 3};
-    EXPECT_TRUE(is_enemy_selected(selectedIds, 42));
-    EXPECT_FALSE(is_enemy_selected(selectedIds, 4));
-}
-
-TEST(SelectedEnemyTest, EmptySelectionHasNoMatch) {
-    const std::vector<int> selectedIds;
-    EXPECT_FALSE(is_enemy_selected(selectedIds, 42));
 }
 
 TEST(FindFirstDeadTest, EmptyRosterAndAllAliveGiveNoMatch) {

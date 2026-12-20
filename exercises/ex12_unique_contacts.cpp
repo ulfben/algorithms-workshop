@@ -1,4 +1,4 @@
-// Challenge 9: Collapse consecutive collision reports in a debug log
+// Challenge 12: Collapse consecutive collision reports in a debug log
 //
 // Within a simulation tick, several colliders can report the same projectile
 // and target pair in a row. For the debug log, keep the first report of
